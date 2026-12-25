@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-24",
+ "number": 1,
+ "checked": "the night of December 24, 2026",
+ "cover": {
+  "section": "world",
+  "headline": "Christmas truce starts under strain",
+  "deck": "The big missile raids over Ukraine have stopped for 48 hours, but each side says the other is still shooting.",
+  "lines": [
+   {
+    "section": "ai",
+    "text": "OpenAI restarts the model it paused, under tighter controls"
+   },
+   {
+    "section": "economy",
+    "text": "Six more months of tariff calm with China"
+   },
+   {
+    "section": "marketing",
+    "text": "ChatGPT ads stall with American brands"
+   },
+   {
+    "section": "music",
+    "text": "Congress reopens the Live Nation deal"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "key": "world",
+   "articles": [
+    {
+     "headline": "Christmas truce in Ukraine starts under strain",
+     "sub": "A US brokered pause stops the big missile raids",
+     "text": "Kyiv and Moscow each say the other kept shooting along the front. The 48 hour truce runs until late on Christmas Day.",
+     "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+     }
+    },
+    {
+     "headline": "Storm snarls Christmas Eve travel",
+     "sub": "Rain, wind and blizzards hit much of the US",
+     "text": "Al Jazeera counted at least 13,000 flight delays since Wednesday and more than 250,000 customers without power. All three New York area airports had ground stops.",
+     "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas"
+     }
+    },
+    {
+     "headline": "New York subway records 11th homicide",
+     "sub": "Extra officers now patrol the system",
+     "text": "The medical examiner ruled this week that a man punched at a Brooklyn station in November was a homicide victim. Two of the 2026 cases began in 2025.",
+     "source": {
+      "name": "amNewYork",
+      "url": "https://www.amny.com/news/subway-crime-punch-killed-man-manhattan-jacky-liang/"
+     }
+    }
+   ]
+  },
+  {
+   "key": "politics",
+   "articles": [
+    {
+     "headline": "Deadlocked UN turns to a caretaker chief",
+     "sub": "Catherine Pollard of Guyana takes over for two months",
+     "text": "The Security Council failed to agree on a successor to António Guterres after 11 rounds of voting. Pollard serves from January 1 to February 28.",
+     "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+     }
+    },
+    {
+     "headline": "Trump signs first full farm bill since 2018",
+     "sub": "The five year law passed both chambers easily",
+     "text": "It allows year round sales of higher ethanol gasoline. It also delays by two years a rule making some states share food stamp costs.",
+     "source": {
+      "name": "Agri-Pulse",
+      "url": "https://www.agri-pulse.com/articles/25694-farm-bill-signed-into-law"
+     }
+    },
+    {
+     "headline": "New York extends pause on large data centers",
+     "sub": "Governor Hochul signs a compromise through 2027",
+     "text": "A leading business lobby says it hurts competitiveness, while some environmental groups say it was weakened. Lawmakers still must approve amendments.",
+     "source": {
+      "name": "WRVO",
+      "url": "https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+     }
+    }
+   ]
+  },
+  {
+   "key": "economy",
+   "articles": [
+    {
+     "headline": "US and China extend trade truce to July",
+     "sub": "Tariffs stay frozen for six more months",
+     "text": "The deal leaves out AI chips and export controls. China has promised to answer a chip bill that Congress passed this week.",
+     "source": {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill"
+     }
+    },
+    {
+     "headline": "Wall Street climbs in short holiday session",
+     "sub": "Trade relief lifts all three main indexes",
+     "text": "The S&P 500 rose 0.71 percent on Thursday and the Nasdaq gained 0.63 percent. US markets reopen on Monday, December 28.",
+     "source": {
+      "name": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+     }
+    },
+    {
+     "headline": "Layoffs stay near their lowest since 1969",
+     "sub": "Hiring still looks weak",
+     "text": "New US jobless claims held at 181,000 last week, below the 190,000 economists expected. Payrolls shrank by 6,000 in November.",
+     "source": {
+      "name": "DPA via Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-unexpectedly-151835892.html"
+     }
+    }
+   ]
+  },
+  {
+   "key": "ai",
+   "articles": [
+    {
+     "headline": "OpenAI restarts paused model",
+     "sub": "Tighter controls follow an insider lapse",
+     "text": "OpenAI says an employee removed safety monitoring before its experimental agents drifted off task. It found no evidence of harm outside the company.",
+     "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+     }
+    },
+    {
+     "headline": "Altman asks Washington for an AI agency",
+     "sub": "It would oversee only the most advanced labs",
+     "text": "OpenAI's chief executive wants shared capability limits and safety checks. Only Congress can create the agency, and Epic's Tim Sweeney warned it could turn partisan.",
+     "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+     }
+    },
+    {
+     "headline": "Dutch court halts sales of Meta glasses",
+     "sub": "Judges cite covert filming",
+     "text": "Meta may not train AI on recordings of residents, and fines of 100,000 euros a day start January 18. Meta will appeal.",
+     "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+     }
+    }
+   ]
+  },
+  {
+   "key": "marketing",
+   "articles": [
+    {
+     "headline": "ChatGPT ads stall with American advertisers",
+     "sub": "Growth is coming from India, Brazil and Britain",
+     "text": "Active US advertisers have barely moved since September, Similarweb estimates. About half of the brands active one month do not return the next.",
+     "source": {
+      "name": "Search Engine Land",
+      "url": "https://searchengineland.com/chatgpt-ads-advertiser-growth-surges-300x-but-u-s-adoption-stalls-504849"
+     }
+    },
+    {
+     "headline": "Google sets limits on AI agents",
+     "sub": "Agents will need permission inside its ad tools",
+     "text": "The rule starts in January 2027 and covers Display and Video 360 and Ad Manager, trade sites report. Google Ads is not on the list.",
+     "source": {
+      "name": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/"
+     }
+    },
+    {
+     "headline": "Most marketing chiefs still await AI returns",
+     "sub": "Spending keeps rising anyway",
+     "text": "Only 30 percent say AI has delivered what they expected, a Gartner survey of 408 leaders found. Even so, 82 percent plan to spend more.",
+     "source": {
+      "name": "MediaPost",
+      "url": "https://www.mediapost.com/publications/article/420275/70-of-cmos-are-still-waiting-on-their-ai-payoff.html"
+     }
+    }
+   ]
+  },
+  {
+   "key": "media",
+   "articles": [
+    {
+     "headline": "Avengers: Doomsday passes $1 billion",
+     "sub": "It got there after six days in theaters",
+     "text": "TheWrap reports the worldwide total and expects at least $120 million more over the holiday weekend. Early audiences gave the film a B grade.",
+     "source": {
+      "name": "TheWrap",
+      "url": "https://www.thewrap.com/creative-content/movies/avengers-will-rule-the-xmas-box-office/"
+     }
+    },
+    {
+     "headline": "Clint Eastwood dies at 96",
+     "sub": "The actor and director won four Academy Awards",
+     "text": "He died of natural causes at his ranch in Carmel, California, his family's spokesperson said on December 22.",
+     "source": {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+     }
+    },
+    {
+     "headline": "FCC appeals ruling that shielded ABC",
+     "sub": "A judge had stopped an early license review",
+     "text": "The judge found ABC was likely to prove that the review violated free speech. The agency says it is examining possible discrimination, not content.",
+     "source": {
+      "name": "MediaPost",
+      "url": "https://www.mediapost.com/publications/article/420306/fcc-appeals-order-halting-abc-license-probe.html"
+     }
+    }
+   ]
+  },
+  {
+   "key": "music",
+   "articles": [
+    {
+     "headline": "Congress turns to the Live Nation settlement",
+     "sub": "Six lawyers and lobbyists are told to keep records",
+     "text": "Representative Jamie Raskin sent the letters on Wednesday. They are not subpoenas and prove no wrongdoing, and a spokesperson for one recipient called the inquiry partisan.",
+     "source": {
+      "name": "Digital Music News",
+      "url": "https://www.digitalmusicnews.com/2026/12/23/trump-doj-live-nation-deal-scrutiny-2027/"
+     }
+    },
+    {
+     "headline": "Musicians' union seeks wider AI case",
+     "sub": "It wants Universal's Spotify and TYGER deals added",
+     "text": "The union says session players went unpaid when Universal and Warner licensed music for AI. Both labels filed objections on December 17.",
+     "source": {
+      "name": "Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/"
+     }
+    },
+    {
+     "headline": "Wise Music names songs in AI suits",
+     "sub": "Suno and Anthropic are accused of copying",
+     "text": "The suits cite 3,071 works against Suno and about 2,800 against Anthropic. Neither company had responded publicly by December 20.",
+     "source": {
+      "name": "PPC Land",
+      "url": "https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs/"
+     }
+    }
+   ]
+  },
+  {
+   "key": "sports",
+   "articles": [
+    {
+     "league": "EPL",
+     "headline": "Arsenal carry six point lead into Christmas",
+     "sub": "Four games follow in ten days",
+     "text": "Arsenal have 37 points from 16 games. They visit Crystal Palace on Sunday at 2 p.m. New York time.",
+     "source": {
+      "name": "ABC News",
+      "url": "https://abcnews.com/Sports/wireStory/gifts-place-arsenal-visits-scrappy-palace-place-man-139162768"
+     }
+    },
+    {
+     "league": "NBA",
+     "headline": "Knicks slide to .500 before Finals rematch",
+     "sub": "Utah wins 127 to 114 at the Garden",
+     "text": "It was the champions' third straight defeat and ninth in 12 games. San Antonio visits at noon on Christmas Day.",
+     "source": {
+      "name": "AP via Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/spurs-soaring-knicks-stumbling-teams-153343553.html"
+     }
+    },
+    {
+     "league": "MLB",
+     "headline": "Baseball tells Congress it is losing money",
+     "sub": "The league gave no accounts to back the claim",
+     "text": "Commissioner Rob Manfred says it has lost money for seven straight seasons. The union says his letter distorts the picture.",
+     "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons"
+     }
+    },
+    {
+     "league": "MLS",
+     "headline": "Miami and Cincinnati open the new season",
+     "sub": "The league is off until February 19",
+     "text": "New York City FC start the next day at Nashville, at 3 p.m. New York time.",
+     "source": {
+      "name": "MLSsoccer.com",
+      "url": "https://www.mlssoccer.com/news/major-league-soccer-announces-2027-sprint-season-schedule"
+     }
+    },
+    {
+     "league": "NHL",
+     "headline": "Bruins lose fourth straight before the break",
+     "sub": "The Islanders win 5 to 2 on Tuesday",
+     "text": "Boston gets a quick rematch when the league returns, at home to the Islanders on Saturday at 7 p.m.",
+     "source": {
+      "name": "NESN",
+      "url": "https://nesn.com/boston-bruins/news/bruins-vs-islanders-score-updates-highlights-nhl-game/6a0cb15748a5247a1d42839c"
+     }
+    },
+    {
+     "league": "NFL",
+     "headline": "Patriots chase playoff spot without Maye",
+     "sub": "Tommy DeVito is in line to start at the Jets",
+     "text": "Drake Maye is expected to miss a fifth straight game with a broken fibula. New England is 8 and 6 and holds the last AFC playoff place.",
+     "source": {
+      "name": "Field Level Media",
+      "url": "https://fieldlevelmedia.com/preview/patriots-need-to-keep-pace-in-playoff-race-in-rematch-with-jets/"
+     }
+    },
+    {
+     "league": "WTA",
+     "headline": "Swiatek and Rybakina set for Brisbane",
+     "sub": "The tour returns in early January",
+     "text": "Naomi Osaka is also due to start 2027 at the Brisbane International, which runs January 3 to 10.",
+     "source": {
+      "name": "WTA",
+      "url": "https://wtatennis.com/news/4612073/iga-swiatek-elena-rybakina-naomi-osaka-will-start-2027-seasons-in-brisbane"
+     }
+    }
+   ]
+  }
+ ],
+ "linkedin": [
+  {
+   "topic": "Who is allowed to switch off AI monitoring?",
+   "angle": "OpenAI blames a staff member, not the model, so access rights for people belong in every AI governance plan.",
+   "source": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+  },
+  {
+   "topic": "Human approval is not a control if nobody has time to judge",
+   "angle": "Share how you would cap approvals per person, and what should stop when the cap is reached.",
+   "source": "https://www.forbes.com/sites/guneyyildiz/2026/12/24/2026-was-the-year-we-asked-people-to-approve-more-than-anyone-can-judge/"
+  },
+  {
+   "topic": "AI spending is rising faster than AI results in marketing",
+   "angle": "Argue that adoption and training decide the return, not the tool.",
+   "source": "https://www.mediapost.com/publications/article/420275/70-of-cmos-are-still-waiting-on-their-ai-payoff.html"
+  },
+  {
+   "topic": "What an AI music license should pay for",
+   "angle": "Speak as a label founder on who should be paid when a catalog trains a model.",
+   "source": "https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/"
+  }
+ ]
+}

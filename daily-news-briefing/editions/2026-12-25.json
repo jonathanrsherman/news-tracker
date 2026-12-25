@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-25",
+ "number": 2,
+ "checked": "the morning of December 25, 2026",
+ "cover": {
+  "section": "world",
+  "headline": "Christmas truce nears its deadline",
+  "deck": "The pause in Ukraine is due to end this afternoon, New York time, with no extension agreed.",
+  "lines": [
+   {
+    "section": "politics",
+    "text": "Justice Department refuses to copy the Epstein files"
+   },
+   {
+    "section": "ai",
+    "text": "Meta staff saw the risk to publishers"
+   },
+   {
+    "section": "marketing",
+    "text": "Google wants Gemini to explain the ad"
+   },
+   {
+    "section": "music",
+    "text": "Labels ask Washington to outlaw fake streams"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "key": "world",
+   "articles": [
+    {
+     "headline": "Ukraine truce nears its end",
+     "sub": "No extension is agreed as the first holiday pause runs out",
+     "text": "The pause expires at 4:01 p.m. New York time on Friday. Kyiv wants one unbroken truce, while Moscow says it has received no concrete proposals.",
+     "source": {
+      "name": "AP via KSAT",
+      "url": "https://www.ksat.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"
+     }
+    },
+    {
+     "headline": "Pope Leo asks the world to wake up",
+     "sub": "His Christmas address ties conscience to fast moving technology",
+     "text": "Pope Leo XIV prayed for civilians in Gaza, Sudan and Ukraine. He said rapid technological progress makes moral questions more urgent.",
+     "source": {
+      "name": "Euronews",
+      "url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+     }
+    },
+    {
+     "headline": "New York has its wettest Christmas Eve",
+     "sub": "Central Park passes the old record by more than an inch",
+     "text": "Central Park took in 2.5 inches of rain by 4 p.m. on Thursday, against the previous Christmas Eve record of 1.42 inches.",
+     "source": {
+      "name": "New York Daily News via Yahoo",
+      "url": "https://yahoo.com/news/weather-news/articles/nyc-sets-record-wettest-christmas-011900045.html"
+     }
+    }
+   ]
+  },
+  {
+   "key": "politics",
+   "articles": [
+    {
+     "headline": "Justice Department refuses to copy Epstein files",
+     "sub": "A congressman is offered a reading room instead",
+     "text": "The department says a new law gives members of Congress access, not copies. Representative Robert Garcia calls that a continued cover up, which officials dispute.",
+     "source": {
+      "name": "International Business Times UK",
+      "url": "https://www.ibtimes.co.uk/doj-rejects-garcia-request-unredacted-epstein-records-1840874"
+     }
+    },
+    {
+     "headline": "Judge orders ICE to restore detainee listings",
+     "sub": "About 21,700 people may have dropped off a public locator",
+     "text": "A federal judge in Boston told the government to list people with final deportation orders again. The Justice Department denies hiding anyone on purpose.",
+     "source": {
+      "name": "ABC News",
+      "url": "https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story"
+     }
+    },
+    {
+     "headline": "Pakistan shuts Al Jazeera's Islamabad office",
+     "sub": "Officials cite a lapsed approval for the network",
+     "text": "Pakistan told the network on Thursday that its office permits are no longer valid. The order follows a complaint about its coverage of armed groups in Balochistan.",
+     "source": {
+      "name": "Arab News Pakistan",
+      "url": "https://www.arabnews.pk/pakistan/pakistan-closes-al-jazeera-office-months-after-tightening-oversight-of-foreign-media-3011050"
+     }
+    }
+   ]
+  },
+  {
+   "key": "economy",
+   "articles": [
+    {
+     "headline": "Asian shares slip as chip bill waits",
+     "sub": "Wall Street had closed higher before the holiday",
+     "text": "Tokyo's Nikkei lost 0.6 percent on Friday as investors watched a US chip export bill. On Thursday the S&P 500 rose 0.71 percent and the Nasdaq 0.63 percent.",
+     "source": {
+      "name": "AP via KSAT",
+      "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+     }
+    },
+    {
+     "headline": "Shoppers deliver strongest holiday since 2022",
+     "sub": "Electronics and online orders lead the gains",
+     "text": "US retail sales rose 5.7 percent from November 1 to December 20, Mastercard said on December 22. The figure is not adjusted for inflation.",
+     "source": {
+      "name": "Mastercard",
+      "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
+     }
+    },
+    {
+     "headline": "Japan's central bank ties rates to AI",
+     "sub": "Chip demand is pushing prices up for now",
+     "text": "Governor Kazuo Ueda said on Thursday that the AI boom will help decide the next rate increase. Many economists expect it in March.",
+     "source": {
+      "name": "Bloomberg via Taipei Times",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870045"
+     }
+    }
+   ]
+  },
+  {
+   "key": "ai",
+   "articles": [
+    {
+     "headline": "Meta staff warned AI could starve publishers",
+     "sub": "A court filing shows their internal comments",
+     "text": "Employees listed lost publisher traffic as a risk of Meta's assistant, according to a copyright suit by Entrepreneur Media. Meta says any copying was fair use.",
+     "source": {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing"
+     }
+    },
+    {
+     "headline": "India asks who pays when agents err",
+     "sub": "A consultation covers agents that pay and share data",
+     "text": "The technology ministry is weighing verifiable agent identities, permissions that can be withdrawn, action logs and human approval. Comments close January 31.",
+     "source": {
+      "name": "Inc42",
+      "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+     }
+    },
+    {
+     "headline": "OpenAI computing bill may reach $90 billion",
+     "sub": "The estimate for 2027 comes from The Information",
+     "text": "That would compare with expected revenue of about $105 billion, The Next Web reports. OpenAI has not confirmed the cost figure.",
+     "source": {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo"
+     }
+    }
+   ]
+  },
+  {
+   "key": "marketing",
+   "articles": [
+    {
+     "headline": "Google tests ads that Gemini explains",
+     "sub": "A sponsored section would sit inside AI answers",
+     "text": "Gemini would tell searchers why a product might suit them, according to a slide deck seen by the Wall Street Journal. Google is still deciding whose voice it should use.",
+     "source": {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/google-ai-overviews-ads-intentional-discovery-gemini"
+     }
+    },
+    {
+     "headline": "Texas judge rules against TikTok parent tools",
+     "sub": "The family feature does not check who a parent is",
+     "text": "The ruling says that breaks state law, the attorney general announced on December 22. TikTok expects to win on appeal.",
+     "source": {
+      "name": "MediaPost",
+      "url": "https://www.mediapost.com/publications/article/420288/tiktok-violates-texas-parental-veto-law-judge-r.html"
+     }
+    },
+    {
+     "headline": "Media prices set to rise 3 percent again",
+     "sub": "Outdoor advertising climbs faster than the average",
+     "text": "ECI Media Management expects US media costs to rise in 2027 at the same pace as 2026, MediaPost reports. That is slower than general inflation.",
+     "source": {
+      "name": "MediaPost",
+      "url": "https://www.mediapost.com/publications/article/420291/media-cost-inflation-stabilizes-at-3-this-year-a.html"
+     }
+    }
+   ]
+  },
+  {
+   "key": "media",
+   "articles": [
+    {
+     "headline": "Streamers quietly drop ten shows",
+     "sub": "Apple TV lost the most, with four series gone",
+     "text": "Deadline found ten series canceled with little or no public notice. Netflix's Man on Fire is among them, despite 40 million views in the first half of 2026.",
+     "source": {
+      "name": "Complex",
+      "url": "https://www.complex.com/pop-culture/a/jadegomez510/quietly-canceled-streaming-shows-2026"
+     }
+    },
+    {
+     "headline": "Lionsgate used AI dubbing on Michael",
+     "sub": "The cast agreed, but audiences were not told",
+     "text": "An AI firm altered about two dozen shots in the Michael Jackson film, Deadline reported on December 22. Lionsgate declined to comment.",
+     "source": {
+      "name": "Deadline via Yahoo",
+      "url": "https://www.yahoo.com/entertainment/movies/articles/revealed-lionsgate-used-ai-dubbing-162000017.html"
+     }
+    },
+    {
+     "headline": "Games market grows to $216.9 billion",
+     "sub": "Mobile brings in more than half of the money",
+     "text": "Games revenue rose 7.6 percent in 2026, according to an early GamesIndustry.biz review covered by Gagadget. Grand Theft Auto VI sold 55.4 million copies.",
+     "source": {
+      "name": "Gagadget",
+      "url": "https://gagadget.com/en/739536-gta-vi-sold-554m-copies-as-console-share-fell-to-22/"
+     }
+    }
+   ]
+  },
+  {
+   "key": "music",
+   "articles": [
+    {
+     "headline": "Labels press Washington to outlaw fake streams",
+     "sub": "The Copyright Office has 228 comments on fraud",
+     "text": "Five groups, including the RIAA and A2IM, want sellers of fake streams held liable. The size of the problem is disputed, and replies are due January 29.",
+     "source": {
+      "name": "Digital Music News",
+      "url": "https://www.digitalmusicnews.com/2026/12/22/usco-music-streaming-inquiry/"
+     }
+    },
+    {
+     "headline": "StubHub faces year end deadline from Schumer",
+     "sub": "New dispute rules for ticket buyers begin January 8",
+     "text": "The senator wants answers by December 31 on a 90 day wait and fees of up to $225. StubHub says its terms match those of other companies.",
+     "source": {
+      "name": "Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/chuck-schumer-warns-stubhub-hell-call-in-the-ftc-unless-it-drops-new-arbitration-terms/"
+     }
+    },
+    {
+     "headline": "Dutch keep Ticketmaster resale open to rivals",
+     "sub": "Fans can sell on other sites through 2028",
+     "text": "The Dutch competition regulator extended Ticketmaster's commitments, Digital Music News reported on Wednesday. It says some risks to competition remain.",
+     "source": {
+      "name": "Digital Music News",
+      "url": "https://www.digitalmusicnews.com/2026/12/23/ticketmaster-netherlands-transfer-requirement-extension/"
+     }
+    }
+   ]
+  },
+  {
+   "key": "sports",
+   "articles": [
+    {
+     "league": "EPL",
+     "headline": "Manchester United last at Christmas",
+     "sub": "It is their first time at the bottom since 1936",
+     "text": "United have 11 points from 16 games and host Nottingham Forest on Sunday. New head coach Mauricio Pochettino says he is very confident of survival.",
+     "source": {
+      "name": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window"
+     }
+    },
+    {
+     "league": "NBA",
+     "headline": "Celtics put ten game streak on the line",
+     "sub": "Five games fill Christmas Day",
+     "text": "Miami visits Boston at 2:30 p.m., after San Antonio plays the Knicks at noon. The Lakers, Timberwolves and Warriors host the later games.",
+     "source": {
+      "name": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/nba_christmas_day_schedule_2026_all_five_games_tv_channels_and_what_to_watch/s1_17668_44754469"
+     }
+    },
+    {
+     "league": "MLB",
+     "headline": "Lockout talks due to restart in January",
+     "sub": "Opening day is still set for March 24",
+     "text": "Players remain locked out during the off season. The Red Sox and Mariners are booked for the first game, if a deal comes in time.",
+     "source": {
+      "name": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-holiday-break-narrows-154819684.html"
+     }
+    },
+    {
+     "league": "MLS",
+     "headline": "New York City FC open in Nashville",
+     "sub": "The league is off until February",
+     "text": "Play returns the weekend of February 19 to 21. New York City FC visit Nashville on February 20 at 3 p.m.",
+     "source": {
+      "name": "MLSsoccer.com",
+      "url": "https://www.mlssoccer.com/news/major-league-soccer-announces-2027-sprint-season-schedule"
+     }
+    },
+    {
+     "league": "NHL",
+     "headline": "Bruins return on Saturday",
+     "sub": "The league is on its holiday break",
+     "text": "Boston hosts the New York Islanders at 7 p.m. on Saturday.",
+     "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nhl/schedule"
+     }
+    },
+    {
+     "league": "NFL",
+     "headline": "Texans stun Eagles with 46 seconds left",
+     "sub": "A late touchdown wins it 17 to 13 in the rain",
+     "text": "C.J. Stroud found Marvin Harrison Jr. from 29 yards on Thursday night. Both teams were already out of the playoff race.",
+     "source": {
+      "name": "NBC Sports",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-texans-score-late-to-beat-eagles-17-13"
+     }
+    },
+    {
+     "league": "WTA",
+     "headline": "Top names start 2027 in Brisbane",
+     "sub": "The tour is off until January 3",
+     "text": "Elena Rybakina, Aryna Sabalenka and Iga Swiatek are due to play the Brisbane International, alongside the United Cup.",
+     "source": {
+      "name": "WTA",
+      "url": "https://wtatennis.com/news/4612073/iga-swiatek-elena-rybakina-naomi-osaka-will-start-2027-seasons-in-brisbane"
+     }
+    }
+   ]
+  }
+ ],
+ "linkedin": [
+  {
+   "topic": "Your AI risk register is a legal record",
+   "angle": "Staff notes about known harm can become court evidence, so give every risk an owner, a decision and a date.",
+   "source": "https://ppc.land/meta-needs-websites-alive-it-would-rather-keep-the-visitors/"
+  },
+  {
+   "topic": "When an AI writes the ad, who signs off the claim?",
+   "angle": "Ask for clear labels, approved facts and a named human owner before brands join in.",
+   "source": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html"
+  },
+  {
+   "topic": "Four controls every AI agent should have",
+   "angle": "Pick the one you would put in place first: identity, permissions, action logs or human approval.",
+   "source": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+  },
+  {
+   "topic": "Streaming fraud needs better data before tougher rules",
+   "angle": "Speak as a label founder for shared numbers and fair appeals, so small artists are not punished by mistake.",
+   "source": "https://ppc.land/fake-fans-real-money-riaa-wants-sellers-of-bogus-streams-held-liable/"
+  }
+ ]
+}
