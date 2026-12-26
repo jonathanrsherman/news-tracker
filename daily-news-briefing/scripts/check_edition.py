@@ -6,8 +6,11 @@ import json
 import re
 import sys
 
-KEYS = ["world", "politics", "economy", "ai", "marketing", "media", "music", "sports"]
+KEYS = ["world", "politics", "economy", "ai", "governance", "marketing", "media", "music", "sports"]
 LEAGUES = ["EPL", "NBA", "MLB", "MLS", "NHL", "NFL", "WTA"]
+TOPICS = ["AI Governance", "AI Strategy", "AI Product Management", "Forward Deployed Engineer", "AI Enablement and Adoption",
+          "Applied AI Engineer", "AI Transformation", "GenAI Content Creation", "GenAI Music and Video Creation"]
+GOVERNANCE_FROM = "2026-12-26"
 ARTICLE = {"headline", "sub", "text", "source"}
 bad = []
 
@@ -47,11 +50,11 @@ def text(o, where=""):
         need(not hit, f"{where}: remove {hit.group(0) if hit else ''} from: {o[:60]}")
 
 
-def article(a, where):
+def article(a, where, label=None):
     where = f"{where}, {a.get('headline', 'no headline')}"
     for f in sorted(ARTICLE):
         need(a.get(f), f"{where}: {f} missing")
-    extra = set(a) - ARTICLE - {"league"}
+    extra = set(a) - ARTICLE - {label}
     need(not extra, f"{where}: remove {sorted(extra)}, an article has only a header, sub-header, description and link")
     need(words(a.get("headline", "")) <= 8, f"{where}: headline is 8 words at most")
     need(words(a.get("sub", "")) <= 12, f"{where}: sub is 12 words at most")
@@ -73,17 +76,23 @@ def edition(e):
     need(all(x.get("section") in KEYS for x in c.get("lines", [])), f"{d}: cover line section unknown")
     got = [s.get("key") for s in e.get("sections", [])]
     need(len(got) == len(set(got)) and set(got) <= set(KEYS), f"{d}: repeated or unknown section")
-    missing = [k for k in KEYS if k not in got]
+    need(got == [k for k in KEYS if k in got], f"{d}: sections are out of order")
+    missing = [k for k in KEYS if k not in got and not (k == "governance" and d < GOVERNANCE_FROM)]
     need(not missing or e.get("quiet"), f"{d}: {missing} missing and not named in quiet")
     for s in e.get("sections", []):
         k, arts = s.get("key"), s.get("articles", [])
-        need(set(s) == {"key", "articles"}, f"{d} {k}: a section has only key and articles")
+        need(set(s) - ({"quiet"} if k == "governance" else set()) == {"key", "articles"}, f"{d} {k}: a section has only key and articles, and governance may add quiet")
         if k == "sports":
             need([a.get("league") for a in arts] == LEAGUES, f"{d} sports: seven articles, one a league, in order")
+        elif k == "governance":
+            have, quiet = [a.get("topic") for a in arts], s.get("quiet", "")
+            need(arts and have == [t for t in TOPICS if t in have], f"{d} governance: one article a topic, known names, in order")
+            for t in TOPICS:
+                need((t in have) != (t in quiet), f"{d} governance: {t} needs an article or a place in the quiet line, not both")
         else:
             need(1 <= len(arts) <= 3, f"{d} {k}: 3 articles at most, found {len(arts)}")
         for a in arts:
-            article(a, f"{d} {k}")
+            article(a, f"{d} {k}", {"sports": "league", "governance": "topic"}.get(k))
     n = len(e.get("linkedin", []))
     need(3 <= n <= 4, f"{d}: 3 or 4 LinkedIn topics, found {n}")
     for t in e.get("linkedin", []):

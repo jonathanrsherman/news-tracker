@@ -44,10 +44,12 @@ One edition:
 }
 ```
 
-- `key` is one of: world, politics, economy, ai, marketing, media, music, sports. The page puts them in this order and gives each its name, color and drawing.
+- `key` is one of: world, politics, economy, ai, governance, marketing, media, music, sports. The page puts them in this order and gives each its name, color and drawing.
 - `cover.section` picks the drawing on the cover. `cover.lines` holds 4 lines from other sections.
-- `articles` holds 3 a section at most.
+- `articles` holds 3 a section at most, apart from governance and sports.
+- Governance is the section AI Governance and Enablement, added December 26, 2026. It holds up to nine, one a topic, in this order: AI Governance; AI Strategy; AI Product Management; Forward Deployed Engineer; AI Enablement and Adoption; Applied AI Engineer; AI Transformation; GenAI Content Creation; GenAI Music and Video Creation. Each also has `"topic": "AI Governance"`. Topics with no news are left out and named in the section's own `"quiet"` line, which sits beside `key` and `articles`.
 - Sports holds seven, one a league, in this order: EPL, NBA, MLB, MLS, NHL, NFL, WTA. Each also has `"league": "EPL"`.
+- Editions before December 26, 2026 have no governance section. They open as they were.
 - The page still opens an edition saved in the first, longer shape (`lead`, `briefs`, `voices`, `leagues`) and cuts it down. The checker accepts only the short shape.
 - Text is plain: no markup, no straight or curly double quotes, no em or en dashes. Apostrophes are fine.
 - Addresses start with https:// and carry nothing after a ? or #.

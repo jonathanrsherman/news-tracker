@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daily news briefing</title>
-<meta name="claude:search" content="A short daily news magazine with a cover and eight sections: world, politics, economy, artificial intelligence, marketing, media, music and sports. Each article is a headline, a sub-header, one or two sentences and a link to the full story. Warm clay, sage and gray grounds, large serif headlines and a loose brush drawing for every section. Also a newsletter, morning paper or news digest.">
+<meta name="claude:search" content="A short daily news magazine with a cover and nine sections: world, politics, economy, artificial intelligence, AI governance and enablement, marketing, media, music and sports. Each article is a headline, a sub-header, one or two sentences and a link to the full story. Warm clay, sage and gray grounds, large serif headlines and a loose brush drawing for every section. Also a newsletter, morning paper or news digest.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap">
 <style>
@@ -13,9 +13,9 @@
    The Anthropic fonts show where they are installed; Source Serif 4 and Figtree stand in elsewhere. */
 :root{color-scheme:light dark;
 --ink:#141413;--paper:#FAF9F5;--cream:#E4DED4;--clay:#AD684D;--orange:#D97757;
---g0:light-dark(#FAF9F5,#141413);--g1:light-dark(#DADAD6,#1F1E1D);--g2:light-dark(#ADBDB7,#22302C);--g3:light-dark(#E8DFD1,#2C2620);
---t1:#B36E55;--t2:light-dark(#86A095,#6F8A80);--t3:#D4A27F;
---text:light-dark(#141413,#FAF9F5);--body:light-dark(#30312F,#DEDBD2);--rule:light-dark(#8E4C34,#E59A7E);--rule2:light-dark(#2F4A42,#B9CEC5);--hair:light-dark(#14141355,#FAF9F544);
+--g0:light-dark(#FAF9F5,#141413);--g1:light-dark(#DADAD6,#1F1E1D);--g2:light-dark(#ADBDB7,#22302C);--g3:light-dark(#E8DFD1,#2C2620);--g4:light-dark(#D4A27F,#43301F);
+--t1:#B36E55;--t2:light-dark(#86A095,#6F8A80);--t3:#D4A27F;--t4:#AD684D;
+--text:light-dark(#141413,#FAF9F5);--body:light-dark(#30312F,#DEDBD2);--rule:light-dark(#8E4C34,#E59A7E);--rule2:light-dark(#2F4A42,#B9CEC5);--rule4:light-dark(#5A2A19,#F0B493);--hair:light-dark(#14141355,#FAF9F544);
 --head:"Anthropic Serif Display","Source Serif 4",Georgia,serif;--sans:"Anthropic Sans Display","Anthropic Sans",Figtree,"Helvetica Neue",Arial,sans-serif;--serif:"Anthropic Serif Text","Anthropic Serif","Source Serif 4",Georgia,serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -75,7 +75,7 @@ svg{display:block;overflow:visible}
 </main>
 <script>
 {
-const SECTIONS=[["world","World and Domestic News",1],["politics","Global and Domestic Politics",2],["economy","Global Economy",3],["ai","Artificial Intelligence",1],["marketing","Marketing and Advertising",2],["media","Media and Entertainment",3],["music","Music Industry",1],["sports","Global Sports",2]];
+const SECTIONS=[["world","World and Domestic News",1],["politics","Global and Domestic Politics",2],["economy","Global Economy",3],["ai","Artificial Intelligence",1],["governance","AI Governance and Enablement",4],["marketing","Marketing and Advertising",2],["media","Media and Entertainment",3],["music","Music Industry",1],["sports","Global Sports",2]];
 const app=document.getElementById("app");
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])).replace(/'/g,"\u2019");
 const safe=u=>/^https:\/\/[^\s"'<>]+$/.test(u||"")?u.replace(/&/g,"&amp;"):"";
@@ -97,23 +97,24 @@ world:["A hand drawn globe on its stand",()=>blob(300,262,188,W)+ring(300,262,19
 politics:["A columned hall",()=>cut("110,236 490,236 490,474 110,474",W)+B("66,226 180,150 300,72 424,152 536,224",18)+B("62,230 190,236 320,228 540,232",16)+[150,250,350,450].map((x,i)=>B(`${x},250 ${x+4},330 ${x-3},400 ${x+1},462`,20)).join("")+B("92,480 220,474 380,484 510,476",16)+B("58,528 200,520 400,532 546,522",19)+ring(300,172,22,10)],
 economy:["Rising bars under an arrow",()=>cut("84,424 170,416 172,530 86,532",W)+cut("202,356 290,348 292,530 204,532",W)+cut("322,274 408,264 410,530 324,532",W)+cut("440,176 526,166 528,530 442,532",W)+B("62,350 150,318 240,250 330,190 410,130 492,58",17)+B("396,64 450,58 500,50 494,100 478,152",18)+B("52,546 200,540 390,550 556,540",14)],
 ai:["Orbits above an open hand",()=>ring(318,206,166,13,W)+ring(318,206,92,12,W)+[[318,206,34],[202,86,28],[262,134,22],[404,226,22],[446,312,28],[340,42,26]].map(a=>blob(...a,W)).join("")+B("150,560 110,490 78,420 102,404 146,470 116,388 140,372 186,452 168,380 194,370 230,446 226,390 252,394 278,462 320,502 372,520 420,506 398,480 360,470",14)+B("372,520 452,548 520,508 548,430 520,350 540,270",14)],
+governance:["A ship's wheel above the waves",()=>blob(300,250,150,W)+[0,1,2,3,4,5,6,7].map(i=>{const a=i*Math.PI/4+.2,c=Math.cos(a),n=Math.sin(a),q=(k,j)=>(300+k*c+j*n).toFixed(1)+","+(250+k*n-j*c).toFixed(1);return B([q(44,0),q(98,3),q(150,-2)].join(" "),11)+B([q(166,0),q(192,3),q(222,0)].join(" "),24)}).join("")+ring(300,250,154,19)+ring(300,250,110,9)+blob(300,250,42,"var(--ink)")+blob(300,250,14,W)+B("34,520 92,488 150,520 212,540 272,494 332,520 392,540 452,496 512,520 566,506",16)+B("90,572 152,548 214,574 276,586 338,554 400,576 462,584 516,562",12)],
 marketing:["A megaphone calling out",()=>cut("190,236 420,112 432,420 196,344",W)+B("186,234 290,184 424,106",18)+B("190,344 300,374 432,424",18)+B("420,96 446,200 450,320 430,436",20)+B("190,232 128,240 104,290 130,338 192,346",18)+B("188,236 194,290 192,344",13)+B("220,356 226,430 250,494 298,488 290,430 276,378",17)+B("488,190 526,164 560,138",15)+B("498,268 540,266 580,262",15)+B("488,346 528,370 562,396",15)],
 media:["A screen with a play mark",()=>cut("82,150 520,138 526,428 86,436",W)+B("76,150 220,140 380,146 524,134 532,280 526,434 380,430 220,440 80,434 72,300 78,146",18)+poly(smooth(pairs("252,212 254,366 382,288 252,212"),4),"var(--ink)")+B("300,440 298,506",17)+B("180,516 300,506 430,514",18)+B("200,44 252,90 298,136",14)+B("410,36 350,86 302,136",14)],
 music:["Two notes in front of a record",()=>blob(330,310,214,W)+ring(330,310,168,7)+ring(330,310,122,7)+blob(330,310,40,"var(--ink)")+B("186,452 190,330 184,200 188,116",19)+B("428,406 432,290 426,180 430,66",19)+B("184,120 270,108 350,84 434,62",36)+blob(146,462,54,"var(--ink)")+blob(388,416,54,"var(--ink)")],
 sports:["A ball at the end of a long bounce",()=>blob(376,214,150,W)+ring(376,214,152,17)+B("240,150 320,196 340,290 312,348",12)+B("440,82 420,160 452,236 520,258",12)+B("40,300 92,372 128,524 160,420 208,378 252,440 270,528 292,470 318,420",14)+B("36,544 200,536 380,548 566,538",16)]
 };
 const field=n=>`var(--g${n})`;
-const TILE=["","30,44 574,28 582,556 22,574","26,30 580,46 570,574 34,560","36,24 570,40 580,566 20,556"];
+const TILE=["","30,44 574,28 582,556 22,574","26,30 580,46 570,574 34,560","36,24 570,40 580,566 20,556","28,36 572,24 578,564 24,578"];
 const art=(k,f)=>{const[t,fn]=ART[k];return `<svg viewBox="0 0 600 600" ${f?'aria-hidden="true"':`role="img" aria-label="${t}"`}>${f?cut(TILE[f],`var(--t${f})`)+`<g transform="translate(48 46) scale(.84)">${fn()}</g>`:fn()}</svg>`};
 
 /* An article is a headline, a sub-header, one or two sentences and one link. Editions saved in the first, longer shape still open: they are cut down here. */
 const cutDown=a=>({headline:a.headline,sub:a.deck||"",text:a.pull||a.text||"",source:(a.sources||[])[0]||{}});
 const articles=s=>s.articles||[s.lead,...(s.briefs||[]).slice(0,2)].filter(Boolean).map(cutDown).concat((s.leagues||[]).map(x=>({league:x.league,headline:x.status,source:{name:x.league+" page",url:x.url}})));
-const item=a=>{const u=safe(a.source?.url);return `<article class="art-item">${a.league?`<p class="league">${esc(a.league)}</p>`:""}<h3>${u?`<a href="${u}" target="_blank" rel="noopener">${esc(a.headline)}</a>`:esc(a.headline)}</h3>${a.sub?`<p class="sub">${esc(a.sub)}</p>`:""}${a.text?`<p class="desc">${esc(a.text)}</p>`:""}${u?`<p class="more">${link(a.source.url,"Read at "+a.source.name)}</p>`:""}</article>`};
+const item=a=>{const u=safe(a.source?.url);return `<article class="art-item">${a.league||a.topic?`<p class="league">${esc(a.league||a.topic)}</p>`:""}<h3>${u?`<a href="${u}" target="_blank" rel="noopener">${esc(a.headline)}</a>`:esc(a.headline)}</h3>${a.sub?`<p class="sub">${esc(a.sub)}</p>`:""}${a.text?`<p class="desc">${esc(a.text)}</p>`:""}${u?`<p class="more">${link(a.source.url,"Read at "+a.source.name)}</p>`:""}</article>`};
 
 function draw(e,all){
   const by=Object.fromEntries((e.sections||[]).map(s=>[s.key,s]));
-  const list=SECTIONS.map(s=>({k:s[0],n:s[1],f:s[2],a:by[s[0]]?articles(by[s[0]]):[]})).filter(s=>s.a.length);
+  const list=SECTIONS.map(s=>({k:s[0],n:s[1],f:s[2],q:by[s[0]]?.quiet,a:by[s[0]]?articles(by[s[0]]):[]})).filter(s=>s.a.length);
   const c=e.cover||{},ck=ART[c.section]?c.section:"world";
   const lines=`<ul class="lines">${(c.lines||[]).map(l=>{const s=SECTIONS.find(x=>x[0]==l.section);return `<li><a href="#sec-${esc(l.section)}"><span>${s?s[1]:""}</span>${esc(l.text)}</a></li>`}).join("")}</ul>`;
   const d=long(e.date);
@@ -123,9 +124,9 @@ function draw(e,all){
 <div class="hero"><div><h1>${esc(c.headline)}</h1><p class="deck">${esc(c.deck)}</p></div>${art(ck,0)}</div>
 ${lines}
 </div></section>
-${list.map(s=>`<section class="sec" id="sec-${s.k}" style="background:${field(s.f)};--a:var(--rule${s.f==2?2:""})"><div class="wrap">
+${list.map(s=>`<section class="sec" id="sec-${s.k}" style="background:${field(s.f)};--a:var(--rule${s.f%2?"":s.f})"><div class="wrap">
 <div class="top"><h2>${s.n}</h2>${art(s.k,s.f)}</div>
-<div class="items${s.a.length>4?" many":""}">${s.a.map(item).join("")}</div></div></section>`).join("")}
+<div class="items${s.a.length>4&&(s.k!="governance"||s.a.length%3)?" many":""}">${s.a.map(item).join("")}</div>${s.q?`<p class="quiet">${esc(s.q)}</p>`:""}</div></section>`).join("")}
 ${e.quiet?`<p class="wrap quiet">${esc(e.quiet)}</p>`:""}
 <footer class="wrap back"><p class="note">Claude writes these summaries from the linked articles. Styled with the Anthropic brand kit for personal use. Not made or endorsed by Anthropic.</p></footer>`;
   document.title="Daily news briefing";
