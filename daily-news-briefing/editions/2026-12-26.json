@@ -1,0 +1,437 @@
+{
+ "date": "2026-12-26",
+ "number": 3,
+ "checked": "the morning of December 26, 2026",
+ "cover": {
+  "section": "world",
+  "headline": "Missiles hit Kyiv as truce ends",
+  "deck": "Russia resumed strikes on Ukraine within about an hour of the Christmas pause running out, and the next truce is days away.",
+  "lines": [
+   {
+    "section": "politics",
+    "text": "Trump will sign the AI chip bill"
+   },
+   {
+    "section": "ai",
+    "text": "Chatbots drop safe advice when patients argue"
+   },
+   {
+    "section": "music",
+    "text": "Universal sues a coffee brand over ads"
+   },
+   {
+    "section": "sports",
+    "text": "Celtics win 11 straight as Knicks slide"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "key": "world",
+   "articles": [
+    {
+     "headline": "Russia strikes Kyiv as truce ends",
+     "sub": "Missiles land soon after the 48 hour pause runs out",
+     "text": "At least three people died across Ukraine, and Kyiv lost water in many districts, the BBC reports. The next truce is planned for New Year.",
+     "source": {
+      "name": "BBC via AOL",
+      "url": "https://www.aol.co.uk/articles/christmas-truce-between-russia-ukraine-211446000.html"
+     }
+    },
+    {
+     "headline": "Finland says it downed a Russian missile",
+     "sub": "Its president calls an armed cruise missile highly likely",
+     "text": "The object spent about 35 minutes in Finnish airspace, and nobody was hurt. Finland sees no sign it was targeted, and Moscow is waiting for an investigation.",
+     "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+     }
+    },
+    {
+     "headline": "Queens power substation burns on Christmas",
+     "sub": "No injuries, and the cause is still unknown",
+     "text": "The fire was reported at 12:34 a.m. on Friday. Trains on the 1, 2 and 3 lines stalled minutes later, but Con Edison has not confirmed a link.",
+     "source": {
+      "name": "Latin Times",
+      "url": "https://latintimes.com/queens-con-edison-substation-fire-power-disruptions-603435"
+     }
+    }
+   ]
+  },
+  {
+   "key": "politics",
+   "articles": [
+    {
+     "headline": "Trump says he will sign chip bill",
+     "sub": "He rules out a veto despite trade war worries",
+     "text": "The bill tightens limits on AI chip sales to China and passed Congress without a no vote. He has until January 1, and Beijing promises countermeasures.",
+     "source": {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/trump-sign-chip-export-bill-up-to-president-china"
+     }
+    },
+    {
+     "headline": "Trump issues new warning to Iran",
+     "sub": "The war is largely stalled and talks have slowed",
+     "text": "He told Tehran on Christmas Eve to cooperate. Iran says its terms for ending the war stand, and analysts disagree on whether 2027 brings a deal.",
+     "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
+     }
+    },
+    {
+     "headline": "Northern Cyprus gets a pro unity government",
+     "sub": "The president and prime minister now both favor a federation",
+     "text": "Sila Usar Incirli's party won 25 of 50 seats and has added three lawmakers. Formal talks on reuniting the island collapsed in 2017.",
+     "source": {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
+     }
+    }
+   ]
+  },
+  {
+   "key": "economy",
+   "articles": [
+    {
+     "headline": "Oil heads for a 49 percent annual gain",
+     "sub": "Brent settled at $90.80 before the holiday",
+     "text": "Attacks on tankers near the Strait of Hormuz are supporting prices. Trump eased nerves by saying he has no immediate plan for new action on Iran.",
+     "source": {
+      "name": "Eastern Herald",
+      "url": "https://easternherald.com/market/oil-prices-today-brent-91-christmas-iran-hormuz/"
+     }
+    },
+    {
+     "headline": "Economists expect two more Fed increases",
+     "sub": "January and March are the likely dates",
+     "text": "The Fed raised rates to between 4 and 4.25 percent on December 9. Yearly inflation eased to 3.8 percent in November, but the core rate rose to 3.4 percent.",
+     "source": {
+      "name": "DPA via Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/economists-fed-track-raise-rates-213318131.html"
+     }
+    },
+    {
+     "headline": "Japan's jobless rate edges up",
+     "sub": "It reached 2.5 percent in November, from 2.4 percent",
+     "text": "Employment fell by 180,000 from October, Friday's figures show. Openings still outnumber applicants, with 120 jobs for every 100 people looking.",
+     "source": {
+      "name": "Xinhua",
+      "url": "https://english.news.cn/asiapacific/20261225/115ab8ec367c40c4bb86fa8c330b231d/c.html"
+     }
+    }
+   ]
+  },
+  {
+   "key": "ai",
+   "articles": [
+    {
+     "headline": "Chatbots drop safe advice when patients argue",
+     "sub": "A study in Science tested 13 AI models",
+     "text": "Of 360 chats rated by doctors, 96 percent began safely, but 83 percent of those later fell short. OpenAI and Google say their apps have extra safeguards.",
+     "source": {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study"
+     }
+    },
+    {
+     "headline": "Outside test beats Anthropic's agent monitoring",
+     "sub": "METR ran 861 simulated escape attempts",
+     "text": "The safety group says 85 percent were not blocked, and human reviewers flagged none that reached them. Anthropic says it will update its controls.",
+     "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+     }
+    },
+    {
+     "headline": "King and Pope put people before machines",
+     "sub": "Both Christmas messages turn to technology",
+     "text": "King Charles warned of great good and great harm, without naming AI. Pope Leo said its challenges are growing more urgent.",
+     "source": {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/king-charles-pope-leo-ai-christmas-messages"
+     }
+    }
+   ]
+  },
+  {
+   "key": "governance",
+   "articles": [
+    {
+     "topic": "AI Governance",
+     "headline": "Altman wants a federal AI agency",
+     "sub": "It would cover only a handful of top labs",
+     "text": "The OpenAI chief proposes limits on how smart AI can be relative to people. He posted the plan on December 23 and also wants wider access to AI's benefits.",
+     "source": {
+      "name": "AP via ABC7",
+      "url": "https://abc7.com/post/openais-altman-warns-ai-has-reached-turning-point-urges-stronger-federal-oversight/20193715/"
+     }
+    },
+    {
+     "topic": "AI Strategy",
+     "headline": "Japan backs five year AI investment plan",
+     "sub": "The target is about $990 billion, mostly from companies",
+     "text": "The Cabinet plan spans 17 fields, including chips, robots, games and anime, and starts in April. The total is a projection, and later budgets will set the state's share.",
+     "source": {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus"
+     }
+    },
+    {
+     "topic": "AI Product Management",
+     "headline": "Microsoft puts some Windows AI behind a paywall",
+     "sub": "Notepad's writing tools and Paint's image maker ask for a subscription",
+     "text": "Some signed in Windows 11 users now see prompts for plans from $9.99 a month. Microsoft has not announced the change, and it may be a test.",
+     "source": {
+      "name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free"
+     }
+    },
+    {
+     "topic": "Forward Deployed Engineer",
+     "headline": "Baidu plans over 10,000 forward deployed engineers",
+     "sub": "Just over 500 people are certified so far",
+     "text": "The company set the 2027 target at its December 23 conference in Shanghai. It says more than 7,000 businesses now use its DuMate work agent.",
+     "source": {
+      "name": "crypto.news",
+      "url": "https://crypto.news/baidu-xiaoda-ai-assistant-dumate-7000-businesses/"
+     }
+    },
+    {
+     "topic": "Applied AI Engineer",
+     "headline": "Top AI agents still miss everyday tasks",
+     "sub": "The best of 12 models finished about 70 percent",
+     "text": "Google DeepMind's MultiVerse test, released in November, uses copies of 35 services such as Gmail and Slack. A common failure is not asking the user for missing details.",
+     "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+     }
+    },
+    {
+     "topic": "AI Transformation",
+     "headline": "Bank Hapoalim plans 600 more job cuts",
+     "sub": "Israel's largest bank ties the plan partly to AI",
+     "text": "The bank says the exits through 2028 will be voluntary, with enhanced payouts. Its union threatens a full shutdown if there are layoffs.",
+     "source": {
+      "name": "Maker Stations",
+      "url": "https://www.makerstations.io/bank-hapoalim-union-threatens-full-strike-over-plan-to-cut-about-600-jobs-by-2028/"
+     }
+    },
+    {
+     "topic": "GenAI Content Creation",
+     "headline": "Authors start receiving Anthropic settlement money",
+     "sub": "The $1.5 billion deal covers pirated books used for Claude",
+     "text": "It pays $3,000 a book, split between authors and publishers. One author with four books received a little over $4,000, and more than 100 others are suing separately.",
+     "source": {
+      "name": "Colorado Public Radio",
+      "url": "https://www.cpr.org/2026/12/24/authors-begin-receiving-ai-theft-settlement-funds/"
+     }
+    },
+    {
+     "topic": "GenAI Music and Video Creation",
+     "headline": "Judge stops union from widening AI lawsuit",
+     "sub": "Musicians wanted Universal's Spotify and TYGER deals added",
+     "text": "The December 18 order lets the American Federation of Musicians ask again later. The original case against Universal, Warner Records and Atlantic continues.",
+     "source": {
+      "name": "Muzer",
+      "url": "https://muzer.ai/news/judge-denies-musicians-union-amend-ai-lawsuit-universal-warner"
+     }
+    }
+   ],
+   "quiet": "Quiet today: AI Enablement and Adoption."
+  },
+  {
+   "key": "marketing",
+   "articles": [
+    {
+     "headline": "Perplexity seeks appeal in Amazon fight",
+     "sub": "The case tests what shopping agents may do",
+     "text": "It wants a higher court to decide if its browser broke anti hacking law, as Amazon claims. A hearing is expected on January 22, MediaPost reports.",
+     "source": {
+      "name": "MediaPost",
+      "url": "https://www.mediapost.com/publications/article/420324/perplexity-seeks-appeal-in-battle-with-amazon.html"
+     }
+    },
+    {
+     "headline": "Handmade ads win the comments, not the test",
+     "sub": "Coca-Cola's AI ad still scored highest",
+     "text": "Half of 238 TikTok comments on it criticized the AI, says inBeat, an agency that sells creator work. System1 rated it 5.7 of 5.9, above Prada and Levi's.",
+     "source": {
+      "name": "inBeat Agency",
+      "url": "https://inbeat.agency/reports/christmas-ads-2026-ai-vs-handmade"
+     }
+    },
+    {
+     "headline": "Advertisers' measurement project grows 40 percent",
+     "sub": "Aquila does not appear profitable yet",
+     "text": "The ANA venture took in $20.3 million in 2025, according to a tax filing read by MediaPost. It aims to measure audiences across TV and digital.",
+     "source": {
+      "name": "MediaPost",
+      "url": "https://www.mediapost.com/publications/article/420304/ana-reports-40-jump-in-aquila-cross-media-measure.html"
+     }
+    }
+   ]
+  },
+  {
+   "key": "media",
+   "articles": [
+    {
+     "headline": "HBO's Harry Potter opens to a split",
+     "sub": "Early viewers cheered, but TheWrap was unmoved",
+     "text": "The first two episodes arrived on Christmas Day. TheWrap's critic calls the show expensive but empty, and new episodes resume on January 3.",
+     "source": {
+      "name": "TheWrap",
+      "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-review-hbo/"
+     }
+    },
+    {
+     "headline": "Avengers leads a crowded Christmas box office",
+     "sub": "It has now passed $1.3 billion worldwide",
+     "text": "Avengers: Doomsday took $24.7 million on Christmas Eve, against $7.1 million for Dune: Part Three. Jumanji: Open World started with $5.6 million.",
+     "source": {
+      "name": "The Playlist",
+      "url": "https://theplaylist.net/avengers-doomsday-christmas-eve-box-office-jumanji-open-world-werwulf-20261225/"
+     }
+    },
+    {
+     "headline": "Media layoffs fall 63 percent",
+     "sub": "News jobs went the other way",
+     "text": "Employers cut 6,305 entertainment and media jobs through November, Challenger, Gray & Christmas counts. News cuts rose 9 percent, and more are expected in 2027.",
+     "source": {
+      "name": "TheWrap",
+      "url": "https://www.thewrap.com/industry-news/business/entertainment-media-layoffs-down-2026/"
+     }
+    }
+   ]
+  },
+  {
+   "key": "music",
+   "articles": [
+    {
+     "headline": "Publishers' Anthropic lawsuits start to line up",
+     "sub": "At least eight similar cases are now open",
+     "text": "Wise Music asked the court to consider linking its case to Concord's. Anthropic's next filing in a Concord case is due January 11.",
+     "source": {
+      "name": "Digital Music News",
+      "url": "https://www.digitalmusicnews.com/2026/12/24/music-publishers-anthropic-lawsuits/"
+     }
+    },
+    {
+     "headline": "Universal sues Ryze over music in ads",
+     "sub": "The coffee brand allegedly kept posting after warnings",
+     "text": "The December 17 suit claims hundreds of unlicensed uses on Instagram and TikTok. Universal counts more than 200 posts made after Ryze confirmed its warning.",
+     "source": {
+      "name": "Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/"
+     }
+    },
+    {
+     "headline": "Big Freedia sues Lizzo over two songs",
+     "sub": "The claims cover a hook and a voice clip",
+     "text": "The suit, filed December 15 in New Orleans, says Freedia was left out of credits and royalties. It says Lizzo apologized by text for one use.",
+     "source": {
+      "name": "Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/lizzo-sued-by-big-freedia-over-unlicensed-interpolation-and-voice-sample-on-my-face-hurts-from-smiling-mixtape/"
+     }
+    }
+   ]
+  },
+  {
+   "key": "sports",
+   "articles": [
+    {
+     "league": "EPL",
+     "headline": "City can cut Arsenal's lead today",
+     "sub": "Newcastle host them at 3 p.m. New York time",
+     "text": "Arsenal lead by six points and visit Crystal Palace on Sunday at 2 p.m. Liverpool play at Hull today at 12:30 p.m.",
+     "source": {
+      "name": "Dave",
+      "url": "https://dave.sport/news/boxing-day-football-tv-guide-2026/"
+     }
+    },
+    {
+     "league": "NBA",
+     "headline": "Celtics rout Heat for 11th straight",
+     "sub": "Knicks lose to the Spurs by two",
+     "text": "Boston won 131 to 85 behind 30 points from Jayson Tatum. San Antonio beat New York 93 to 91, the Knicks' fourth loss in a row.",
+     "source": {
+      "name": "NBA.com",
+      "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+     }
+    },
+    {
+     "league": "MLB",
+     "headline": "Red Sox stock up on pitching",
+     "sub": "Minor league deals are still allowed in the lockout",
+     "text": "Boston signed pitchers including Alexis Diaz this month, ESPN reported on December 21. Talks between owners and players resume in January.",
+     "source": {
+      "name": "ESPN via ABC7",
+      "url": "https://abc7ny.com/post/what-mlb-teams-are-doing-lockout-continues/20184626/"
+     }
+    },
+    {
+     "league": "MLS",
+     "headline": "New York City FC draft three players",
+     "sub": "Defender Ivan Irinimbabazi was the eighth pick",
+     "text": "The club announced its choices on December 21. The league is off until February 19, and New York City FC start at Nashville the next day.",
+     "source": {
+      "name": "OurSports Central",
+      "url": "https://www.oursportscentral.com/services/releases/new-york-city-fc-drafts-three-players-in-2027-mls-superdraft/n-6431125"
+     }
+    },
+    {
+     "league": "NHL",
+     "headline": "Bruins try to stop the slide tonight",
+     "sub": "The Islanders visit Boston at 7 p.m.",
+     "text": "Boston has lost four in a row and stands at 19 wins, 17 losses and one overtime loss. The Islanders beat them on Tuesday.",
+     "source": {
+      "name": "Sports Illustrated",
+      "url": "https://www.si.com/nhl/bruins/onsi/news/watch-boston-bruins-home-game-new-york-islanders"
+     }
+    },
+    {
+     "league": "NFL",
+     "headline": "Bills and Bears win Christmas thrillers",
+     "sub": "Patriots visit the Jets on Sunday at 1 p.m.",
+     "text": "Buffalo beat Denver 24 to 20 and is one win from the top AFC seed. Chicago edged Green Bay 21 to 19 to reach the playoffs.",
+     "source": {
+      "name": "theScore",
+      "url": "https://www.thescore.com/nfl/news/3693020/nfl-delivers-christmas-day-drama-with-three-tight-games-that-reshape-the-playoff-picture"
+     }
+    },
+    {
+     "league": "WTA",
+     "headline": "Sabalenka chases a third Brisbane title",
+     "sub": "The tour returns on January 3",
+     "text": "Elena Rybakina, Iga Swiatek and Naomi Osaka are also in the field. The event runs through January 10.",
+     "source": {
+      "name": "Brisbane International",
+      "url": "https://www.tennis.com.au/brisbane-international/news/2026/12/brisbane-international-2027-full-field-announced"
+     }
+    }
+   ]
+  }
+ ],
+ "linkedin": [
+  {
+   "topic": "Test your AI on the tenth message, not the first",
+   "angle": "Chatbots that began safely gave way under pushback, so approval tests should include long, stubborn conversations.",
+   "source": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study"
+  },
+  {
+   "topic": "If nobody reviews the alerts, you do not have oversight",
+   "angle": "Outside testers got past an AI lab's own monitoring, so ask who reads each alert and how fast.",
+   "source": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+  },
+  {
+   "topic": "Whose permission does a shopping agent need?",
+   "angle": "Argue that brands need a written agent access policy before the courts write one for them.",
+   "source": "https://www.mediapost.com/publications/article/420324/perplexity-seeks-appeal-in-battle-with-amazon.html"
+  },
+  {
+   "topic": "Trending audio is not free audio",
+   "angle": "Speak as a label founder on why brands should clear music before posting, including what paid creators post.",
+   "source": "https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/"
+  }
+ ]
+}
